@@ -1,0 +1,19 @@
+# Studio place files and lock files (scripts in src/ are the source of truth)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Rojo / tooling output
+sourcemap.json
+Packages/_Index/
+DevPackages/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+
+# Local save backups (player data, never commit)
+backups/

@@ -1,0 +1,4 @@
+# Toolchain pinned for this project. After installing Rokit, run `rokit install`.
+[tools]
+rojo = "rojo-rbx/rojo@7.4.4"
+stylua = "JohnnyMorganz/StyLua@2.6.0"
