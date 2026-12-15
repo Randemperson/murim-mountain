@@ -1,6 +1,6 @@
 # Murim Mountain
 
-Working title. A Roblox game for manhwa readers: train at a mountain sect, break through martial realms, climb tier by tier, and fight in a free-for-all tournament every 10 minutes with battlegrounds-style combat. Players pick a fighting style, fist or sword, and a martial art within it.
+Working title. A Roblox game for manhwa readers: train at the Mount Hua Sect, break through martial realms, climb tier by tier, and fight in a free-for-all tournament every 10 minutes with battlegrounds-style combat. Players pick a fighting style, fist or sword, and a martial art within it.
 
 - Full design: `docs/DESIGN.md`
 - Why the combat is shaped this way: `docs/RESEARCH.md`
@@ -22,7 +22,7 @@ This file is a starter written before any code existed. Update it as the project
 
 ## Design rules that must not drift
 
-- **Generic murim only.** No names, characters, techniques, story or art from any existing manhwa, novel or game. The Strongest Battlegrounds, Jujutsu Shenanigans and Ninja Legends are structural references only: never copy their names, animations, effects or UI. Art and technique names in the docs are placeholders.
+- **Mount Hua setting, shared names only.** The sect is the Mount Hua Sect. Arts and internal energy may use names shared across murim fiction (the list and its caveats are under "Technique names" in `docs/DESIGN.md`); do not add a name to that list without the owner. Nothing that belongs to one series: no characters, plot, art, logos, titles or individual stance names from any single manhwa, novel or game. Moves inside an art use original names. The Strongest Battlegrounds, Jujutsu Shenanigans and Ninja Legends are structural references only: never copy their names, animations, effects or UI.
 - **The arena is normalized.** Same HP and base damage for everyone. Progress gives more arts to choose from and cosmetics, never raw power in PvP. Nothing sold for Robux may affect a fight.
 - **Style never changes stats.** Fist and sword differ in M1 chain, look and which arts can be equipped. Strength, Qi and Footwork are shared, so switching style costs no progress.
 - **Combat is data-driven.** Each style's M1s and each art's techniques are tables in `Config` (damage, range, hitbox, timings, stun, knockback, move type, armor and invincibility flags, animation and sound ids). Adding a style or an art must not need new combat logic.

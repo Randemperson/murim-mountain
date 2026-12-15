@@ -4,14 +4,16 @@ Working title. First written 2026-12-14, then revised the same day after researc
 
 ## Pitch
 
-A Roblox game for manhwa readers. You join a mountain sect as a new disciple, train your body and qi, break through martial realms, and climb the mountain tier by tier. Every 10 minutes a bell rings and anyone who wants to can fight in a free-for-all tournament at the peak, with battlegrounds-style combat where everyone has equal power.
+A Roblox game for manhwa readers. You join the Mount Hua Sect as a new disciple, train your body and qi, break through martial realms, and climb the mountain tier by tier. Every 10 minutes a bell rings and anyone who wants to can fight in a free-for-all tournament at the peak, with battlegrounds-style combat where everyone has equal power.
 
 The position: existing murim games on Roblox are RPGs where progression decides fights. This one keeps the cultivation grind for status and variety, and makes the fights themselves about skill.
 
 ## Setting rules
 
-- Generic murim: a mountain sect, elders, disciples, realm names.
-- No names, characters, techniques, story or art from any existing manhwa, novel or game. Every art and technique name in this document is a placeholder that needs the same check as the game name.
+- The setting is the Mount Hua Sect. Mount Hua is a real mountain, and the sect has appeared in wuxia and murim fiction by many authors for decades, so the name is shared ground.
+- Names that are shared across the genre may be used for arts and internal energy. A name counts as shared when it appears in several unrelated works or is a real-world martial arts term. The current list is under "Technique names" below.
+- Nothing that belongs to one series: no characters, plot, art, logos, titles or individual stance names from any single manhwa, novel or game. The four techniques inside each art keep original names for this reason.
+- The game's title and thumbnails must not look like an official product of any series.
 - Ninja Legends (training loop), The Strongest Battlegrounds and Jujutsu Shenanigans (combat feel) are structural references only. Never copy their assets, names, animations or UI.
 
 ## Core loop: train, climb, break through
@@ -87,16 +89,16 @@ A martial art is this game's version of a battlegrounds character. It is a fixed
 - 4 techniques on keys 1 to 4, each with a cooldown
 - 1 awakening with 2 ultimate techniques
 
-Each art belongs to one style. The launch has one art per style, and both are free. More arts come later through manuals.
+Each art belongs to one style. The launch has one art per style, Bamboo Leaf Hand and Six Harmonies Sword, and both are free. More arts come later through manuals, up to the Twenty-Four Movement Plum Blossom Sword at the top.
 
 Techniques are built from a small set of move types: basic, barrage, grab, area, mobility, counter and extender. Each kit follows the same template so the two arts are comparable:
 
-| Slot | Job | Fist: Iron Mountain Fist | Sword: Clear Stream Sword |
+| Slot | Job | Fist: Bamboo Leaf Hand | Sword: Six Harmonies Sword |
 |---|---|---|---|
-| 1 | Gap closer and combo starter | Stepping Strike: a lunging punch | Stream Step: a dash-through slash |
+| 1 | Gap closer and combo starter | Leaf Step: a lunging strike | Stream Step: a dash-through slash |
 | 2 | Launcher and extender | Rising Palm: launches, and can pick up a downed target | Rising Crescent: launches. Used in the air it becomes a diving cut that grounds the target |
-| 3 | Heavy pressure | Hundred Fists: a barrage whose last hit breaks guard | Scattering Rain: a wide multi-slash with long knockback |
-| 4 | Counter | Returning Wave: catch the attack and throw | Still Water: deflect and riposte, staggering anyone close |
+| 3 | Heavy pressure | Hundred Leaves: a barrage whose last hit breaks guard | Scattering Rain: a wide multi-slash with long knockback |
+| 4 | Counter | Bending Bamboo: give way to the attack, then snap back with a throw | Still Water: deflect and riposte, staggering anyone close |
 
 Technique cooldowns start around 15 to 20 s. Some techniques grant armor (M1s do not interrupt them) or brief invincibility at set moments; these are flags in the technique's config.
 
@@ -111,14 +113,38 @@ Technique cooldowns start around 15 to 20 s. Some techniques grant armor (M1s do
 
 - A meter fills from damage you deal. It needs 150 damage in the arena, so a strong player awakens about once a round. It resets each round.
 - Activating it plays a short pose with invincibility and a shockwave that pushes nearby fighters back, then lasts 30 s.
-- While awakened, your aura intensifies and your 4 techniques are replaced by 2 ultimate techniques.
+- The awakened state is named for your internal energy art. Everyone starts with **Violet Mist Divine Art**, which wraps you in a violet aura. **Polaris Energy** is the top internal art, with a starlight aura. It comes from manuals and changes the look, never the numbers.
+- While awakened, your 4 techniques are replaced by your art's 2 ultimate techniques.
 
-| | Fist awakening: Unbound Qi | Sword awakening: Sword Heart |
+| | Bamboo Leaf Hand | Six Harmonies Sword |
 |---|---|---|
 | Ultimate 1 | Mountain Breaker: a cinematic single-target finisher | Thousand Cuts: a cinematic single-target finisher |
 | Ultimate 2 | Tremor Stomp: an area hit around you | Severing Line: a long line slash, strong for ring-outs |
 
 Ultimates are the moments players will clip and share, so they get the best animation and effects in the game.
+
+## Technique names
+
+Arts and internal energy use names that are common across murim fiction. The moves inside each art are original.
+
+| Tier | Sword art | Fist art | Internal energy (awakening look) |
+|---|---|---|---|
+| Starter, free | Six Harmonies Sword | Bamboo Leaf Hand | Violet Mist Divine Art |
+| Rare | Plum Blossom Sword | Iron Palm | |
+| Top | Twenty-Four Movement Plum Blossom Sword | Plum Blossom Fist | Polaris Energy |
+
+Where each name stands:
+
+- **Twenty-Four Movement Plum Blossom Sword**: the genre's standard pinnacle art for Mount Hua. It appears under this name in several unrelated Korean murim series.
+- **Plum Blossom Sword**: the sect's signature style across the genre.
+- **Six Harmonies Sword** and **Bamboo Leaf Hand**: Mount Hua's foundation sword art and hand technique in more than one series. "Six harmonies" is also a real-world martial arts term.
+- **Plum Blossom Fist** and **Iron Palm**: names of real-world kung fu traditions.
+- **Violet Mist Divine Art**: Mount Hua's internal art across the genre. It originated in Jin Yong's novels and has been reused widely since. Use the name only.
+- **Polaris Energy**: the owner's pick. It could not be traced to a shared convention or to a specific series, so confirm where it comes from before launch. Keep it as an energy name: a "North Star" fist art would read as a different, famous manga.
+
+Tiers describe rarity and spectacle. In the arena every art uses fixed damage values, so the top art is the hardest to get and the best looking, never the strongest.
+
+The top sword art's kit, with original move names: First Bloom (gap closer), Rising Branch (launcher), Petal Storm (wide multi-slash), Frost Guard (counter), and the ultimates Mountain in Bloom (cinematic finisher) and Petal Tide (a wave of blossoms across the ring). Plum blossoms should bloom from every swing.
 
 **Playtest gate 2:** both arts, counters and awakening are tested by the owner before the tournament is built.
 
@@ -137,7 +163,7 @@ Ultimates are the moments players will clip and share, so they get the best anim
 
 ## Collection and quests
 
-- **Art manuals**: unlock additional martial arts. Rarity reflects how hard an art is to get and how flashy it looks, never how strong it is. Rolled with qi earned in game.
+- **Art manuals**: unlock additional martial arts and internal energy arts, following the tiers under "Technique names". Rarity reflects how hard an art is to get and how flashy it looks, never how strong it is. Rolled with qi earned in game.
 - **Elixirs and herbs**: rare pickups around the mountain that give temporary training boosts.
 - **Sect chores**: short quests such as "carry 20 buckets" or "defeat the second gate elder".
 
